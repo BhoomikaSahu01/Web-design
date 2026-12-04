@@ -1,0 +1,32 @@
+/*  here h1 is tagname selector */
+h1{
+    background: gray;
+    color: rgb(171, 32, 32);
+    border: 2px solid rgb(11, 234, 22);
+}
+
+/* p{
+    color: yellowgreen;
+    font-size: 30px;
+    text-shadow: 1px 1px black;
+} */
+
+/*  id selector */
+para1{
+    background: rgb(170, 35, 58);
+}
+para2{
+    font-size:35px;
+    color:rgb(6, 17, 103);
+}
+
+/* class selector */
+.bg{
+    background-color: gainsboro;
+}
+.col{
+    color: rgb(74, 56, 148)
+}
+.bdr{
+    border: 5px dotted goldenrod;
+}
