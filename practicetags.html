@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html tags</title>
+    <!-- rel relationshio -->
+    <link rel="stylesheet" href="">
+</head>
+<body>
+<h1>HTML Tags</h1>
+<!--Container tags-->
+<h1> heading</h1>
+<!--Empty Tags-->
+<!--alt providing description of image-->
+<img  src = https://static.vecteezy.com/system/resources/thumbnails/050/391/615/small_2x/abstract-teal-landscape-with-silhouetted-trees-reflected-photo.jpg alt = "river" width = 200px>
+
+<!--heading tags-->
+<h1>heading</h1>
+<h2>heading</h2>
+<h3>heading</h3>
+<h4>heading</h4>
+<h5>heading</h5>
+<h6>heading</h6>
+<!--paragraph tag-->
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit quasi a odit repellat in! Ipsum quam voluptates blanditiis hic repellat quis pariatur, eaque alias dolor sapiente suscipit nam, ipsam sed.</p>
+<pre>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, animi iusto recusandae laudantium distinctio, ab doloremque esse, ullam unde consectetur sapiente! Doloribus consequuntur fugiat cumque ipsum, perferendis ab modi delectus?</pre>
+
+<!--block/inline tags-->
+<!--block tags-->
+<div>1</div>
+<div>2</div>
+<div>3</div>
+<div>4</div>
+<!--inline tags-->
+<span>1</span>
+<span>2</span>
+<span>3</span>
+<span>4</span>
+
+<!--link tags-->
+<!-- Anchor tag  target="_blank open a new browser tab-->
+<a href="https://www.youtube.com/" target="_blank">Youtube</a>
+
+<!--Table tag
+<table> – Creates a table.
+<tr> – Table Row. Creates a row in a table.
+<th> – Table Heading. Creates a heading cell (usually bold and centered).
+td> – Table Data. Creates a normal data cell.
+-->
+
+<h2>Student Table</h2>
+<Table border="1">
+    <tr> 
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>city</th>
+    </tr>
+    <tr>
+        <td>101</td>
+        <td>Rahul</td>
+        <td>Indore</td>
+    </tr>
+     <tr>
+        <td>102</td>
+        <td>Nancy</td>
+        <td>Betul</td>
+    </tr>
+
+</Table>
+
+<!--list tag-->
+<ol type="1">
+    <li>mango</li>
+    <li>banana</li>
+    <li>orange</li>
+</ol>
+
+<!-- it makes bullet points -->
+<ul type = "square">
+    <li>Apple</li>
+    <li>Mango</li>
+    <li>Banana</li>
+    <li>Orange</li>
+</ul>
+
+<!-- format tags -->
+<b>bold</b><br>
+<i>inline</i><br>
+<u>underline</u><br>
+<!-- H2o  sub-->
+ h<sub>2</sub>o<br>
+ <!--sup a2+b2+2ab -->
+  a<sup>2</sup>+b<sup>2</sup>2ab<br><br>
+
+<!-- abbr -->
+ <abbr title="Hyper Text Markup Language">HTML</abbr><br><br>
+
+ <!-- Form Tags -->
+  <form action="welcome.html" method="get">
+
+    <!-- label> – Defines a label for an input field. -->
+
+<label for="uname">username</label>
+<input type="text" id="uname" placeholder=" ">
+
+<!-- type password -->
+ <label for ="pass">password</label><br>
+    <input type = "password" name ="pws" id = "pass"
+    placeholder= "enter password"><br><br>
+
+<!-- type radio -->
+ <label for = "gender">Gender</label><br><br>
+    Male:<input type="radio" value = "Male" name = "gender">
+    female:<input type="radio" value = "Female" name = "gender">
+    other:<input type = "radio" value = "other" name = "gender"><br><br>
+
+<!-- type email -->
+ <label for="email">Email</label><br><br>
+    <input type="email" name="Email" id = "email" placeholder="enter email" required><br><br>
+
+<!-- type file -->
+  <label for="photo">Photo</label><br><br>
+    <input type="file" name = "Photo" id="photo"><br><br>
+
+<!-- type number -->
+ <label for="moblile">Mobile</label><br><br>
+    <input type="number" name = "Mobile" id = "mobile"><br><br>
+
+<!-- range -->
+ <label for="age">Age</label><br><br>
+    <input type="range" min="18" max="100" value="22" name = "age" step = 20><br><br>
+
+<!-- type tel -->
+  <label for="telephone">Telephone</label><br>
+    <input type ="tel" name="telephone" placeholder="enter telephone Number"><br><br>
+
+<!-- type time -->
+  <label for="">Birth time</label><br>
+    <input type ="time" name="Birth time"><br><br>
+
+<!-- Datetime-local -->
+ <label for="">Date of Birth</label><br>
+    <input type ="datetime-local" name="dateAndTime"><br><br>
+
+<!-- week type -->
+  <label for="">week</label><br>
+    <input type ="week" name="week"><br><br>
+
+<!-- type month -->
+ <label for="">month</label><br>
+    <input type ="month" name="month"><br><br>
+
+<!-- url type -->
+ 
+    <label for="">Facebook link</label><br>
+    <input type ="url" name="fblink" placeholder = "Enter fb link  like https://www.fb.com/username" required><br><br>
+
+
+
+
+
+
+<select name="city" id="cityname">
+    <option selected disabled>select city</option>
+    <option>jaipur</option>
+    <option>hoshangabad</option>
+    <option>ilahbaad</option>
+    <option>Bhopal</option><br><br>
+
+</select><br><br>
+<!-- <textarea> – Creates a multi-line text box --><form>
+    <label for="msg">Enter your message:</label><br>
+    <textarea id="msg"  name="message" rows="5" cols="30" placholder="Write your message here"></textarea>
+    </form>
+
+
+
+
+  </form>
+
+
+
+
+    
+</body>
+</html>

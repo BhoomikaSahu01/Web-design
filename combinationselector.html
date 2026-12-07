@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combinator selector</title>
+    <style>
+        /* descendent selector (space) */
+        #mydiv p{
+            color: rgb(123, 54, 54);
+            font-size: 35px;
+        } 
+
+        /* child selector(>) */
+        div>p{
+            background-color: rgb(120, 95, 222);
+        } 
+
+        /* adjacent sibling selector(+) */
+         div+p{
+            color: brown;
+            background: pink;
+            font-size: 30px
+
+         };  
+
+        /* general sibling selector(~) */
+         div~p{
+            font-size: 25px;
+            color: yellowgreen;
+            text-shadow: 1px 1px
+        } 
+
+
+
+    </style>
+</head>
+<body>
+    <p>0. sibling</p>
+    <div id="mydiv">
+        <p>1. child tag</p>
+        <p>2. child tag</p>
+        <span>
+            <p>1. sub child</p>
+            <p>2. sub child</p>
+        </span>
+        <p>3.child tag</p>
+        <p>4. child tag</p>
+    </div>
+    
+    
+</body>
+</html>
